@@ -1,0 +1,142 @@
+{
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "torch": "2.7.1+cu118",
+  "gpu": "NVIDIA GeForce RTX 3080 Laptop GPU",
+  "rows": [
+    {
+      "n": 1024,
+      "mode": "CPU batches of 32",
+      "median_ms": 0.5309999996825354,
+      "min_ms": 0.49859999990076176,
+      "max_ms": 0.6951000000299246,
+      "max_abs_error": 5.960464477539063e-08,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 1024,
+      "mode": "CPU full batch",
+      "median_ms": 0.15089999988049385,
+      "min_ms": 0.13170000011086813,
+      "max_ms": 0.19010000005437178,
+      "max_abs_error": 0.0,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 1024,
+      "mode": "CUDA batches of 32",
+      "median_ms": 2.1292000001267297,
+      "min_ms": 1.985299999887502,
+      "max_ms": 2.2601000000577187,
+      "max_abs_error": 8.940696716308594e-08,
+      "peak_vram_bytes": 9714688
+    },
+    {
+      "n": 1024,
+      "mode": "CUDA resident",
+      "median_ms": 0.0874000002113462,
+      "min_ms": 0.08160000015777769,
+      "max_ms": 0.12090000018361025,
+      "max_abs_error": 8.940696716308594e-08,
+      "peak_vram_bytes": 9968640
+    },
+    {
+      "n": 1024,
+      "mode": "CUDA round trip",
+      "median_ms": 0.14870000040900777,
+      "min_ms": 0.1415000001543376,
+      "max_ms": 0.1615999999557971,
+      "max_abs_error": 8.940696716308594e-08,
+      "peak_vram_bytes": 10034176
+    },
+    {
+      "n": 16384,
+      "mode": "CPU batches of 32",
+      "median_ms": 10.368800000378542,
+      "min_ms": 9.678700000222307,
+      "max_ms": 12.56310000007943,
+      "max_abs_error": 8.940696716308594e-08,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 16384,
+      "mode": "CPU full batch",
+      "median_ms": 0.42170000006080954,
+      "min_ms": 0.4162000000178523,
+      "max_ms": 0.5670999998983461,
+      "max_abs_error": 0.0,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 16384,
+      "mode": "CUDA batches of 32",
+      "median_ms": 34.10639999992782,
+      "min_ms": 33.300600000075065,
+      "max_ms": 35.051299999850016,
+      "max_abs_error": 1.1920928955078125e-07,
+      "peak_vram_bytes": 11680768
+    },
+    {
+      "n": 16384,
+      "mode": "CUDA resident",
+      "median_ms": 0.18079999972542282,
+      "min_ms": 0.17440000010537915,
+      "max_ms": 2.168999999867083,
+      "max_abs_error": 1.043081283569336e-07,
+      "peak_vram_bytes": 18488320
+    },
+    {
+      "n": 16384,
+      "mode": "CUDA round trip",
+      "median_ms": 0.4739999999401334,
+      "min_ms": 0.4577999998218729,
+      "max_ms": 0.6954999998924905,
+      "max_abs_error": 1.043081283569336e-07,
+      "peak_vram_bytes": 19536896
+    },
+    {
+      "n": 131072,
+      "mode": "CPU batches of 32",
+      "median_ms": 82.31049999994866,
+      "min_ms": 81.80210000000443,
+      "max_ms": 114.34109999981956,
+      "max_abs_error": 1.4901161193847656e-07,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 131072,
+      "mode": "CPU full batch",
+      "median_ms": 7.575900000119873,
+      "min_ms": 7.170100000166713,
+      "max_ms": 9.774000000106753,
+      "max_abs_error": 0.0,
+      "peak_vram_bytes": null
+    },
+    {
+      "n": 131072,
+      "mode": "CUDA batches of 32",
+      "median_ms": 258.47669999984646,
+      "min_ms": 251.71769999997196,
+      "max_ms": 269.53980000007505,
+      "max_abs_error": 1.1920928955078125e-07,
+      "peak_vram_bytes": 29498368
+    },
+    {
+      "n": 131072,
+      "mode": "CUDA resident",
+      "median_ms": 1.0666999996828963,
+      "min_ms": 1.0523000000830507,
+      "max_ms": 2.0921999998790852,
+      "max_abs_error": 1.1920928955078125e-07,
+      "peak_vram_bytes": 88218624
+    },
+    {
+      "n": 131072,
+      "mode": "CUDA round trip",
+      "median_ms": 2.308300000095187,
+      "min_ms": 2.2650000000794535,
+      "max_ms": 2.471100000093429,
+      "max_abs_error": 1.1920928955078125e-07,
+      "peak_vram_bytes": 96607232
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "python": "3.13.1",
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "sqlite": "3.45.3",
+  "rows": [
+    {
+      "rows": 1000,
+      "reports": 125,
+      "exceeds": 241,
+      "generation_s": 0.0144,
+      "validation_s": 0.0203,
+      "import_s": 0.0722,
+      "read_s": 0.0123,
+      "aggregation_s": 0.0054,
+      "sqlite_bytes": 110592
+    },
+    {
+      "rows": 100000,
+      "reports": 12500,
+      "exceeds": 25069,
+      "generation_s": 0.2357,
+      "validation_s": 0.3,
+      "import_s": 1.3906,
+      "read_s": 1.1377,
+      "aggregation_s": 0.048,
+      "sqlite_bytes": 6832128
+    },
+    {
+      "rows": 1000000,
+      "reports": 125000,
+      "exceeds": 252176,
+      "generation_s": 2.3171,
+      "validation_s": 4.2915,
+      "import_s": 22.6631,
+      "read_s": 15.2838,
+      "aggregation_s": 0.8522,
+      "sqlite_bytes": 70901760
+    }
+  ]
+}
